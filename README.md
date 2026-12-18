@@ -2,16 +2,6 @@
 
 **Predictive autoscaling for Kubernetes using PSI (Pressure Stall Information) metrics and Temporal Fusion Transformer (TFT) deep learning model.**
 
-## Project Status: Phase 5 Complete ✅
-
-**Model Performance on Real Kubernetes Data:**
-- ✅ **Precision: 92.0%** (optimized from 79.3%)
-- ✅ **Recall: 100.0%** (catches every spike)
-- ✅ **F1 Score: 95.8%**
-- ✅ **Validated on 385 real Kubernetes PSI samples**
-
-**Ready for:** Phase 6 - Production Deployment
-
 ---
 
 ## Overview
@@ -271,7 +261,3 @@ For questions or contributions, please open an issue in the repository.
 
 ---
 
-**Status**: Production-Ready Model ✅  
-**Last Updated**: September 1, 2026  
-**Model Version**: tft_psi_model.ckpt (v1.0)  
-**Performance**: 92% Precision, 100% Recall
